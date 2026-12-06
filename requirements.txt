@@ -1,0 +1,4 @@
+# The static review engine runs on the standard library alone (ast + re).
+# Live-LLM review notes only:
+openai>=1.30
+python-dotenv>=1.0
